@@ -1,5 +1,5 @@
 ---
-name: web-scraping-master
+name: web-scraping-master-zh
 description: >-
   高级Python爬虫工程师教学技能。以10年+经验的爬虫工程师视角，
   由浅入深教授Python数据采集全链路知识，覆盖9层反爬阶梯、5种解析引擎、
