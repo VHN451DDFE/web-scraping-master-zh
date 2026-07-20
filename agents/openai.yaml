@@ -1,0 +1,5 @@
+﻿interface:
+  display_name: "爬虫大师（中文）"
+  short_description: "基于国内中文资料的 Python 爬虫教学、调试与工程化 Skill"
+  brand_color: "#10B981"
+  default_prompt: "使用 $web-scraping-master-zh 用中文资料教我 Python 爬虫"
