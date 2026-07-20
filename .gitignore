@@ -1,0 +1,12 @@
+# Local backups and generated files
+*.bak
+__pycache__/
+.pytest_cache/
+.venv/
+httpcache/
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
